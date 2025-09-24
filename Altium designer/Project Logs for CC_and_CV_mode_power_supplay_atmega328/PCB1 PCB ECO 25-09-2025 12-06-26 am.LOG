@@ -1,0 +1,21 @@
+Added Component: Designator=D?(DO-214AC)
+Add component (AddParameter): Name = "Check price"; Value = "https://www.lcsc.com/product-detail/C2902910.html?s_z=n_m7%2520doide"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part #"; Value = "C2902910"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "MSKSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mfr. Part #"; Value = "M7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DO-214AC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "M7"; VariantName = "[No Variations]"
+Added Component: Designator=K?(RELAY_SRD-05VDC-SL-C)
+Add component (AddParameter): Name = "Check price"; Value = "https://www.lcsc.com/product-detail/C35449.html?s_z=n_SRD-05VDc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part #"; Value = "C35449"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Songle Relay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mfr. Part #"; Value = "SRD-05VDC-SL-C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Through Hole,19.2x15.6mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SRD-05VDC-SL-C"; VariantName = "[No Variations]"
+Added Component: Designator=U?(TQFP-32(7x7))
+Add component (AddParameter): Name = "LCSC Part #"; Value = "C14877"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "MICROCHIP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mfr. Part #"; Value = "ATMEGA328P-AU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TQFP-32(7x7)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "ATMEGA328P-AU"; VariantName = "[No Variations]"
+Added Class: Name=Sheet1
